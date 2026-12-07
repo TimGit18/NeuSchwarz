@@ -155,7 +155,7 @@
 ----------------------------------------------------------------------------------------------------------------------------------
 ### Flankenspiele  
 ----------------------------------------------------------------------------------------------------------------------------------
-17 Flankenspiele - Königsindischer Angriff
+17 Flankenspiele - Königsindischer Angriff  
 18 Flankenspiele - Sokolski-Eröffnung  
 19 Flankenspiele - Nimzowitsch-Larsen-Angriff  
 20 Flankenspiele - The Dunst  
@@ -181,3 +181,22 @@
 03 Semi-Offenes Sizilianisch    - Moskauer System, Ungarisches System, Prins-System  
 04 Anti-Offenes Sizilianisch    - Italienisches System, Pseudo-Alapin-System, Sizilianisches Springerspiel  
 05 Flanken-Sizilianisch         - Flügelgambit, Anderssen-System, Zvjaginsev-System  
+
+----------------------------------------------------------------------------------------------------------------------------------
+### Buch 3: Königsindische Verteidigung  
+----------------------------------------------------------------------------------------------------------------------------------
+01 Mar del Plata-System         - Klassisches System, Modernes System, Beliavsky-System, Bajonett-Angriff, Alternatives System  
+02 Klassisches System           - Petrosian-System, Abtauschsystem, Gligoric-System, Averbakh-System  
+03 Aggressives System           - Vier-Bauern-Angriff, Sämisch-System, Sämisch-Angriff  
+04 Positionelles System         - Panno-System, Jugoslawisches System, Makogonov-System, Ungarisches System, Seirawan-System  
+05 Alternatives System          - Sokolov-System, Basman-Williams-Angriff, Smyslov-System, Semi-Smyslov-System, London-System  
+
+----------------------------------------------------------------------------------------------------------------------------------
+### Buch 3: Anti-Königsindisch  
+----------------------------------------------------------------------------------------------------------------------------------
+01 Königsspringerspiel          - London-System, Torre-Angriff, Barry-Angriff, Königsfianchetto, Doppelfianchetto, The Speckled Egg  
+02 Damenspringerspiel           - Rapport-Jobava-System, Veresov-System, Blackmar-Diemer-Gambit  
+03 Damenbauerspiel              - Trompowsky-System, Colle-System, Stonewall-Angriff, Benko-Angriff, Gibbins-Weidenhagen-Gambit  
+04 Englische Eröffnung          - Königsindisches System, Botvinnik-System  
+05 Flankenspiele                - Königsindischer Angriff, Sokolski-Eröffnung, Nimzowitsch-Larsen-Angriff, The Dunst, Bird-Eröffnung, Grob-Baseman-Angriff  
+
