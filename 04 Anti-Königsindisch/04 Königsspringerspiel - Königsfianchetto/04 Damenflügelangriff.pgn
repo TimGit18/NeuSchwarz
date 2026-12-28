@@ -1,0 +1,15 @@
+[Event "Fighting the Anti-King's Indians"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Königsflügel-Fianchetto"]
+[Black "Damenflügelangriff"]
+[Result "*"]
+[Annotator "Yelena Dembo"]
+[ECO "A00"]
+[PlyCount "16"]
+[GameId "2392091077271569"]
+[EventDate "2011.08.10"]
+
+{[%evp 0,22,19,25,29,23,52,16,12,23,15,12,46,31,37,27,41,13,37,20,54,45,38,29,42]} 1. d4 Nf6 2. Nf3 g6 3. g3 Bg7 4. Bg2 O-O 5. O-O d6 {Weiß vermeidet die Aufstellung mit c4 und d4 zum Königsinder. Statt dessen wirll er eine Pirc-Aufstellung wählen, in der der Läufer auf g2 nicht optimal steht. Der schwarze Plan sieht e7-e5 vor, wonach er sich mit c7-c6 und Dd8-c7 konsolidiert. Wenn Weiß aber auf e5 abtauscht, dann erhöht Schwarz den Druck auf e4 mit b6 und Lb7. Sollte Weiß die Spannung im Zentrum zurückhalten, so wird Schwarz gewöhnlich mit der Entwicklung auf dem Damenflügel fortfahren: b7-b5 oder b6, Lb7 und Tad8, gefolgt won exd4 und c7-c5 mit starkem Druck gegen e4 oder weitere Ausdehnung auf dem Damenflügel. Dieser Plan ähnelt Varianten aus der Philidor-Verteidigung, in denen Weiß a2-a4 spielt, um b5 zu verhindern. Jedoch kann Schwarz trotzdem b5 nach Vorbereitung durch Tb8 spielen. Ein Damenflügel-Angriff wird eingeleitet mit} 6. a4 {Dieses System ist ein Markenzeichen des legendären Oleg Romanishin, neuerdings popularisiert von Efstratios Grivas. Weiß möchte einen flexiblen Aufbau wählen und je nachdem mit e4 oder c4 fortsetzen. Weiß gewinnt etwas Raum auf dem Damenflügel, was später nützlich sein kann. Nachteil dabei ist, dass Schwarz nicht a5 antworten muss, stattdessen entwickelt er sich mit Sbd7 und e5 normal weiter.} Nbd7 7. a5 {Das mag der beste Zug sein, zumindest konsequent. Weiß verhindert e5 wegen dxe5 und a5-a6. Also muss Schwarz ein Tempo spendieren für den Zug c6, der normalerweise nicht notwendig ist.} c6 8. Nc3 {Weiß optiert wieder für einen Pirc-artigen Aufbau.} Qc7 {Dieser Zug bereitet e7-e5 vor. Das Feld d8 wird für den Turm freigemacht und der Bauer c6 beschützt im Falle von a5-a6.} *
+
